@@ -145,6 +145,12 @@ Published plans, tiers and prices.
 
 - [Oruk Plans Pricing](https://apis.io/plans/oruk-ai/oruk-ai-plans-pricing/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Oruk Finops](https://apis.io/finops/oruk-ai/oruk-ai-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -165,18 +171,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 62.9** — strong · rubric 0.28.0 · scored 2026-11-17
+**Kin Score 64.6** — strong · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
+| Discoverability | 80.0 |
 | Contract quality | 64.3 |
 | Contract governance | 22.0 |
 | Operational transparency | 42.9 |
 | Developer ergonomics | 56.4 |
-| Access clarity | 89.4 |
+| Access clarity | 95.7 |
 
-**Agent readiness 44.2** — agent-ready (gated down from agent-native)
+**Agent readiness 45.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -193,7 +199,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
-| Agent Card | — |
+| Agent Card | flavored (partial credit) |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
